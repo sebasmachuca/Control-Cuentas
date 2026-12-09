@@ -1,0 +1,9 @@
+CONTROL DE CUENTAS - proyecto para generar el APK (sin instalar nada)
+
+1. Crea una cuenta gratis en github.com y un repositorio nuevo (por ejemplo "control-cuentas").
+2. Descomprime este ZIP y arrastra TODO su contenido (incluida la carpeta .github) a la pagina del repositorio -> "Commit changes".
+3. Abre la pestana "Actions" -> "Construir APK" -> "Run workflow". Demora unos 5 a 8 minutos.
+4. Entra a la ejecucion terminada, baja a "Artifacts" y descarga "Control-de-Cuentas-APK". Dentro esta app-debug.apk.
+5. Pasa el APK al celular, abrelo y acepta "instalar apps de origen desconocido".
+
+Si la pestana Actions no muestra el flujo, crea el archivo a mano: Add file -> Create new file, nombre ".github/workflows/apk.yml", y pega el contenido del archivo del mismo nombre.
